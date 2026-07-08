@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi Sistem Pencernaan</title>
+</head>
+<body>
+  <div id="overlay">
+      <h1>
+          Simulasi Edukasi<br>
+          Sistem Pencernaan Manusia
+      </h1>
+
+      <p>
+          Pelajari perjalanan makanan di dalam tubuh manusia.
+      </p>
+
+      <button id="startBtn">
+          ▶ Mulai Simulasi
+      </button>
+
+  </div>
+
+  <div id="infoPanel">
+
+      <span id="stageCounter"></span>
+
+      <div id="progressTrack">
+        <div id="progressBar"></div>
+      </div>
+
+      <h2 id="organTitle"></h2>
+
+      <p id="organText"></p>
+
+      <div id="btnRow">
+        <button id="prevBtn">⟲ Sebelumnya</button>
+        <button id="nextBtn">Selanjutnya ➜</button>
+      </div>
+
+      <button id="resetBtn">↺ Ulangi Simulasi</button>
+
+      <p id="hint">Mouse: putar & zoom kamera &nbsp;•&nbsp; Keyboard: ← → navigasi, R reset</p>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
